@@ -1,6 +1,6 @@
 import Image from 'next/image';
 
-const tvHallImages = [
+const tvLoungeImages = [
   "/tv1.jpg",
   "/tv2.jpg",
   "/tv3.jpg",
@@ -15,19 +15,19 @@ const tvHallImages = [
   "/tv15.png"
 ];
 
-export default function TVHallCategory() {
+export default function TVLoungeCategory() {
   return (
     <section>
-      <h1 className="text-3xl font-bold text-[#3e2c23] mb-4">TV Hall</h1>
+      <h1 className="text-3xl font-bold text-[#3e2c23] mb-4">TV Lounge</h1>
       <p className="mb-6 text-[#5c4636]">
-        Elegant TV hall and living room woodwork, including TV units, wall panels, and decorative shelving. Designed for comfort and luxury.
+        Elegant TV lounge and living room woodwork, including TV units, wall panels, and decorative shelving. Designed for comfort and luxury.
       </p>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-        {tvHallImages.map((src, idx) => (
+        {tvLoungeImages.map((src, idx) => (
           <div key={src} className="rounded-lg overflow-hidden">
             <Image
               src={src}
-              alt={`TV Hall Image ${idx + 1}`}
+              alt={`TV Lounge Image ${idx + 1}`}
               width={400}
               height={300}
               className="object-cover w-full h-56"
